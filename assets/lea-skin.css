@@ -1,0 +1,15 @@
+/* Lead Elite Academy reskin (Dec 4, 2026): brings the older pages onto the cinematic look of the new homepage. */
+:root{--navy:#0A0F14;--deep:#0A0F14;--abyss:#05080B;--cream:#ECE6D8;--cream-70:rgba(236,230,216,.74);--cream-45:rgba(236,230,216,.62);
+  --display:'Big Shoulders Display',Impact,'Arial Narrow',sans-serif;--imp:'Big Shoulders Display','Arial Narrow',sans-serif;--body:'IBM Plex Sans','Segoe UI',system-ui,sans-serif}
+body{background:#0A0F14}
+h1,h2{font-family:var(--display)!important;font-weight:900!important;text-transform:uppercase;letter-spacing:-.005em!important;line-height:.95!important}
+h1{font-size:clamp(2.8rem,6.6vw,5.8rem)}
+h2{font-size:clamp(2.2rem,4.6vw,3.9rem)}
+h3{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:0;line-height:1}
+h1 em,h2 em,h3 em{font-style:normal!important;color:var(--gold)!important;font-weight:900!important}
+.eyebrow{font-family:var(--body)!important;font-weight:600!important;letter-spacing:.01em!important;text-transform:none!important;font-size:.95rem!important}
+.eyebrow::before{display:none!important}
+.btn{font-family:var(--display)!important;font-weight:800!important;letter-spacing:.04em!important;font-size:1.05rem!important;border-radius:0!important}
+.nav,.nav.stuck{background:rgba(10,15,20,.92)}
+.nav .links a,.links a{letter-spacing:.02em!important;text-transform:none!important;font-family:var(--body)!important;font-size:.92rem!important}
+article p,.post p,.prose p{font-size:1.06rem;line-height:1.7}
