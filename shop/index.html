@@ -13,8 +13,9 @@
 .shop{padding:150px 0 clamp(80px,10vw,130px);background:linear-gradient(180deg,var(--steel),var(--night) 420px)}
 .shophead{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:end;margin-bottom:clamp(36px,4vw,56px)}
 .shophead .eyebrow{font-weight:600;font-size:.95rem;color:var(--brass);margin-bottom:1rem}
-.shophead h2{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(2.8rem,7vw,6rem);line-height:.9;text-wrap:balance}
-.shophead h2 em{font-style:normal;color:var(--brass)}
+.shophead h1,.shophead h2{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(2.8rem,7vw,6rem);line-height:.9;text-wrap:balance}
+.shophead h1{margin-block:.83em}
+.shophead h1 em,.shophead h2 em{font-style:normal;color:var(--brass)}
 .shophead .lead{margin-top:1.2rem}
 .orderok{border:1px solid var(--brass);background:rgba(200,163,75,.08);padding:1.2rem 1.4rem;display:flex;flex-direction:column;gap:.4rem;font-size:.95rem;color:var(--haze)}
 .orderok b{color:var(--bone);font-size:1.05rem}
@@ -109,7 +110,7 @@ body.cart-open .cartov{opacity:1;pointer-events:auto}
 <div class="shophead">
     <div>
       <div class="eyebrow rv">The shop</div>
-      <h2 class="rv d1">Carry the standard <em>off the floor.</em></h2>
+      <h1 class="rv d1">Carry the standard <em>off the floor.</em></h1>
       <p class="lead rv d2">The book that built the program<span class="nomerchcopy"> and</span><span class="merchcopy">,</span> the audiobook in Brandon’s own voice<span class="merchcopy">, and the gear</span>. Secure checkout by Stripe. <span class="merchcopy">Merch ships in the US; digital</span><span class="nomerchcopy">Digital</span> orders land in your inbox within a minute.</p>
     </div>
     <div class="orderok rv d2" id="orderok" hidden>
