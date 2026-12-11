@@ -239,6 +239,28 @@ if(ind.indexOf(h)>-1){location.replace('industries/'+(h==='who'?'':'#'+h));}})()
 </section>
 
 <style>
+.press{background:#05080B;border-top:1px solid var(--line)}
+.press .grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
+.press .src{display:inline-block;margin-top:1.1rem;font-size:.93rem;color:var(--haze);border-bottom:1px solid var(--line)}
+.press .src:hover{color:var(--bone);border-color:var(--brass)}
+@media(max-width:900px){.press .grid{grid-template-columns:1fr}}
+</style>
+<section class="press band" id="press" aria-labelledby="press-h">
+  <div class="wrap grid">
+    <div class="rv">
+      <span class="label">As featured on CBT News</span>
+      <h2 class="t-l" id="press-h">Leadership training needs a daily rhythm.</h2>
+      <p class="lead" style="margin-top:1rem">Brandon joined Adam Marburger on CBT News&rsquo; <b>Training Camp</b> to talk about putting leadership into practice, and why it only sticks when it runs on a daily rhythm.</p>
+      <a class="src" href="https://www.youtube.com/watch?v=DMiK627rNic" target="_blank" rel="noopener">Watch on YouTube</a>
+    </div>
+    <button class="reelbtn rv d1" type="button" data-yt="DMiK627rNic" aria-label="Play the CBT News Training Camp interview with Brandon Thornhill">
+      <img src="assets/cbt-news-poster.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+      <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span>
+    </button>
+  </div>
+</section>
+
+<style>
 .elite{background:var(--steel)}
 .elite .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:40px;align-items:end;margin-bottom:clamp(40px,5vw,72px)}
 .pillar{display:grid;grid-template-columns:clamp(70px,11vw,150px) minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(18px,3vw,48px);align-items:center;padding:clamp(18px,2.4vw,30px) 0;border-top:1px solid var(--line);transition:background .3s}
@@ -539,6 +561,7 @@ if(ind.indexOf(h)>-1){location.replace('industries/'+(h==='who'?'':'#'+h));}})()
   const po=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('in',e.isIntersecting)),{rootMargin:'-45% 0px -45% 0px'});
   document.querySelectorAll('.pillar').forEach(p=>po.observe(p));
   /* Inline 90-second reel (Bunny) */
+  document.querySelectorAll('[data-yt]').forEach(b=>b.addEventListener('click',()=>{ const w=document.createElement('div'); w.className='reel-frame'; const f=document.createElement('iframe'); f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0&modestbranding=1&playsinline=1'; f.title='CBT News Training Camp: Brandon Thornhill on leadership'; f.allow='accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture;fullscreen'; f.allowFullscreen=true; f.referrerPolicy='strict-origin-when-cross-origin'; w.appendChild(f); b.replaceWith(w); if(window.fbq) fbq('trackCustom','WatchPress'); }));
   document.querySelectorAll('[data-live]').forEach(b=>b.addEventListener('click',()=>{ const w=document.createElement('div'); w.className='reel-frame'; const f=document.createElement('iframe'); f.src='https://iframe.mediadelivery.net/embed/728526/'+b.dataset.live+'?autoplay=true&preload=true&responsive=true'; f.title='Brandon Thornhill speaker reel'; f.allow='accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen'; f.allowFullscreen=true; w.appendChild(f); b.replaceWith(w); if(window.fbq) fbq('trackCustom','WatchReel'); }));
   /* $5 book click → pixel event if pixel is on */
   document.querySelectorAll('[data-seat]').forEach(a=>a.addEventListener('click',()=>{ if(window.fbq) fbq('trackCustom','BookClick'); }));
