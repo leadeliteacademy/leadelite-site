@@ -244,6 +244,7 @@ footer a{color:var(--ash);text-decoration:none}footer a:hover{color:var(--gold)}
 .ybcard small{font:800 12.5px var(--d);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
 .ybcard h3{font-size:clamp(30px,3.2vw,46px);margin:10px 0 12px;min-height:2em}
 .ybcard p{color:var(--ash);font-size:16px;min-height:4.6em}
+.ybcard p.ybmis{min-height:0;margin-bottom:10px;color:var(--bone);font-weight:600}
 .ybsteps{list-style:none;margin:16px 0 0;padding:0;border-top:1px solid var(--rule);counter-reset:s}
 .ybsteps li{padding:11px 0;border-bottom:1px solid var(--rule);font-size:15px;color:var(--ash);counter-increment:s}
 .ybsteps li::before{content:counter(s,decimal-leading-zero);font:900 15px var(--d);color:var(--gold);margin-right:12px}
