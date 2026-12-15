@@ -12,7 +12,7 @@
     '.a11y-skip:focus{top:12px}' +
     ':focus-visible{outline:2px solid #c8a24a!important;outline-offset:3px!important}' +
     '.a11y-motion{position:fixed;left:14px;bottom:14px;z-index:9999;font:600 12px/1 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#efeae1;background:rgba(3,10,22,.88);border:1px solid rgba(239,234,225,.5);border-radius:999px;padding:10px 14px;cursor:pointer}' +
-    '@media (max-width:760px){.a11y-motion{bottom:84px}}' +
+    '@media (max-width:760px){.a11y-motion{bottom:18px;left:10px;font-size:10px;padding:8px 10px;opacity:.85}}' +
     'footer .fl{flex-wrap:wrap;row-gap:.9em}' +
     'html.a11y-still *,html.a11y-still *::before,html.a11y-still *::after{animation-play-state:paused!important;transition:none!important}';
   d.head.appendChild(css);
