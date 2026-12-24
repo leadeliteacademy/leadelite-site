@@ -31,7 +31,7 @@ section{position:relative}
 .nav ul a:hover,.nav ul a[aria-current]{color:var(--bone)}
 .nav .btn{min-height:44px;padding:0 20px;font-size:16px}
 .burger{display:none;margin-left:auto;background:none;border:2px solid var(--rule);color:var(--bone);font:800 14px var(--d);letter-spacing:.12em;text-transform:uppercase;height:44px;padding:0 14px}
-@media(max-width:1020px){.nav ul{display:none;position:absolute;top:68px;left:0;right:0;background:var(--night);flex-direction:column;gap:0;padding:8px 18px 18px;border-bottom:1px solid var(--rule)}.nav ul.open{display:flex}.nav ul a{display:block;padding:14px 0;font-size:17px;border-bottom:1px solid var(--rule)}.burger{display:block}.nav .btn{display:none}}
+@media(max-width:1180px){.nav ul{display:none;position:absolute;top:68px;left:0;right:0;background:var(--night);flex-direction:column;gap:0;padding:8px 18px 18px;border-bottom:1px solid var(--rule)}.nav ul.open{display:flex}.nav ul a{display:block;padding:14px 0;font-size:17px;border-bottom:1px solid var(--rule)}.burger{display:block}.nav .btn{display:none}}
 
 /* hero */
 .hero{min-height:min(100svh,980px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;isolation:isolate}
